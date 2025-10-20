@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi! My name is Harshi and I'm a CS major!
 
 <!--
 **harshitha6789/harshitha6789** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
